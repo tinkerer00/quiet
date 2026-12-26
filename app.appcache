@@ -1,0 +1,8 @@
+CACHE MANIFEST
+# version 1  (change this number after editing any file, so the iPad picks it up)
+CACHE:
+index.html
+app.js
+icon.png
+NETWORK:
+*
